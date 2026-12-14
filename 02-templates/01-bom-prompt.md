@@ -8,16 +8,16 @@ Copie pelo botão no canto do bloco e troque cada pergunta entre colchetes pela 
 
 ```text
 CONTEXTO
-[O que a IA precisa saber para entender a situação?]
+[essas mudancas sao aprovada por lei ]
 
 INSTRUÇÃO
-[O que você quer que a IA faça?]
+[seque todas infornacoes e me avivar se nao tem certeza ]
 
 OBJETIVO
-[Por que você precisa disso? O que deve acontecer depois?]
+[preciso dissp pra ser o mais claro com os colaboradores e decidimos juntos a melhor escala
 
 FORMATO
-[Como a resposta deve ser entregue?]
+[simple e didatico]
 ```
 
 ## Teste do Estagiário
