@@ -9,13 +9,13 @@ Copie pelo botão no canto do bloco, troque o que está entre colchetes e cole n
 ```text
 Quero comparar [opção A], [opção B] e [outras opções].
 
-Meu objetivo é: [decisão que preciso tomar].
+Meu objetivo é: [melhor escala para a empresa nao parar me de 3 opcoes para a empresa nao parar ela trabalha 24 horas tem 4 turnos com 5 pessoas ].
 
 Use estes critérios:
-1. [critério 1]
-2. [critério 2]
-3. [critério 3]
-4. [critério 4]
+1. [trabalhar 24 horas 1]
+2. [todos os dias 2]
+3. [sabado e domingo 3]
+4. [feriados tambem 4]
 
 Para cada opção:
 - apresente evidências relevantes;
