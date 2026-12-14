@@ -5,17 +5,17 @@ Antes de usar uma resposta da IA.
 ## 1. Pare
 
 - [ ] Qual o impacto se estiver errado?
-- [ ] É uma decisão importante?
-- [ ] Pode gerar prejuízo?
-- [ ] Envolve outras pessoas?
+- [ x] É uma decisão importante?
+- [x ] Pode gerar prejuízo?
+- [x ] Envolve outras pessoas?
 
 ## 2. Confira
 
-- [ ] Os fatos estão corretos?
-- [ ] Os números fazem sentido?
-- [ ] Datas e nomes estão corretos?
-- [ ] As fontes existem e sustentam a afirmação?
-- [ ] O contexto foi interpretado corretamente?
+- [ x] Os fatos estão corretos?
+- [x ] Os números fazem sentido?
+- [ x] Datas e nomes estão corretos?
+- [x ] As fontes existem e sustentam a afirmação?
+- [ x] O contexto foi interpretado corretamente?
 
 ## 3. Use
 
