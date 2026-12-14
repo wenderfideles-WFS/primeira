@@ -2,13 +2,13 @@
 
 Antes de enviar, publicar ou entregar:
 
-- [ ] A mensagem preserva minha intenção?
-- [ ] O público está correto?
-- [ ] O tom combina com a situação?
-- [ ] O nível de detalhe está adequado?
-- [ ] Há fatos, números, nomes ou datas que preciso conferir?
-- [ ] A IA inventou alguma informação?
+- [x ] A mensagem preserva minha intenção?
+- [ x] O público está correto?
+- [x ] O tom combina com a situação?
+- [x ] O nível de detalhe está adequado?
+- [ x] Há fatos, números, nomes ou datas que preciso conferir?
+- [x] A IA inventou alguma informação?
 - [ ] Existe algo genérico ou artificial que eu deveria reescrever?
-- [ ] Eu assumiria esse texto como meu?
+- [ x] Eu assumiria esse texto como meu?
 
 **A IA pode ajudar a escrever. A decisão sobre o que comunicar continua sendo sua.**
