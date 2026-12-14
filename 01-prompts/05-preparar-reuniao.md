@@ -10,19 +10,19 @@ Copie pelo botão no canto do bloco, troque o que está entre colchetes e cole n
 Quero chegar preparado para [reunião].
 
 OBJETIVO
-[O que precisa estar resolvido?]
+[O que precisa estar resolvido? opcao de horario ]
 
 CONTEXTO
-[O que a IA precisa saber sobre a reunião ou o projeto?]
+[O que a IA precisa saber sobre a reunião ou o projeto? escala 5 por 2]
 
 RECURSOS
-[Quais informações, documentos ou ferramentas podem ser usados?]
+[usar informacoes sobre a nova vei da escala 5 por 2]
 
 LIMITES
-[O que a IA não pode fazer sem a minha aprovação?]
+[O que a IA não pode fazer sem a minha aprovação? nao manadr nenhum email sem minha resisao e aprovacao]
 
 SUCESSO
-[Como saberemos que a preparação ficou boa?]
+[usar infornacoes oficiais e mandar links de secagem]
 
 Organize a entrega em:
 1. contexto;
