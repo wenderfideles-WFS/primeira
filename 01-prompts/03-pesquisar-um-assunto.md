@@ -7,7 +7,7 @@ Use quando você precisa entender um tema e saber o que está bem sustentado.
 Copie pelo botão no canto do bloco, troque o que está entre colchetes e cole na IA que você usa.
 
 ```text
-Quero pesquisar [tema/pergunta] para [objetivo da pesquisa].
+Quero pesquisar [tema escala 5 por 2].
 
 1. Explique o tema de forma clara.
 2. Separe fatos, interpretações e pontos ainda incertos.
@@ -16,7 +16,7 @@ Quero pesquisar [tema/pergunta] para [objetivo da pesquisa].
 5. Sinalize divergências entre fontes quando existirem.
 6. Ao final, resuma o que está bem sustentado e o que ainda precisa ser verificado.
 
-Formato desejado: [resumo / tabela / tópicos / comparação]
+Formato desejado: [resumo / comparação]
 ```
 
 > Lembrete: responder não é o mesmo que pesquisar. Confira as fontes antes de usar a informação.
