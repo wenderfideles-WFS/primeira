@@ -8,19 +8,19 @@ Copie pelo botão no canto do bloco e troque cada pergunta entre colchetes pela 
 
 ```text
 OBJETIVO
-[O que precisa estar resolvido?]
+[escala de 40 horas semanas?]
 
 CONTEXTO
-[O que a IA precisa saber?]
+[isso e lei do governo]
 
 RECURSOS
-[O que ela pode utilizar?]
+[noticias oficiais e leis]
 
 LIMITES
-[O que ela não pode fazer?]
+[ nao invebtar ou pegar noticias nao checadas]
 
 SUCESSO
-[Como saberei que terminou corretamente?]
+[resumir e dar um passo a apasso como foi feito e se nao tiver certeza fazer perguntas]
 
 Antes de começar, mostre como pretende realizar essa tarefa.
 ```
