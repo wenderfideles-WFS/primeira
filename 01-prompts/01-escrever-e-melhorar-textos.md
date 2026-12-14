@@ -8,20 +8,19 @@ Copie pelo botão no canto do bloco, troque o que está entre colchetes e cole n
 
 ```text
 CONTEXTO
-Estou escrevendo para [público/situação].
+Estou escrevendo para [colaboradores da  empresa SKC] .
 
 INSTRUÇÃO
-Ajude a [escrever / revisar / reorganizar / simplificar] o conteúdo abaixo.
+Ajude a [escrever um texto simplificado] o conteúdo abaixo.
 
 OBJETIVO
-Quero que a pessoa entenda [resultado desejado].
+Quero que a pessoa entenda [que sua prenseca e muito importante].
 
 FORMATO
-Entregue em [e-mail / mensagem / post / texto curto / tópicos], com tom [direto / profissional / informal / didático].
+Entregue em exto curto / tópicos], com tom [ informal / didático].
 
 CONTEÚDO BASE
-[cole aqui suas ideias, fatos ou rascunho]
-```
+[com o fim da escala 6 por 2 para a escala 5 por 2 onde o funcionario tem que trabalhar 40 horas semanais e ele participaram de votacao para achar u melhor horario]
 
 ## Antes de Usar
 
