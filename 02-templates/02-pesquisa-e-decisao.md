@@ -10,23 +10,23 @@ Copie pelo botão no canto do bloco e troque cada pergunta entre colchetes pela 
 
 ```text
 PERGUNTA
-[O que quero descobrir?]
+[qual a melhor escala
 
 PESQUISA
-[Que informações externas ou atuais preciso consultar?]
+[ informações de sites oficias]
 
 FONTES E EVIDÊNCIAS
-[Quais fontes sustentam a resposta? Há divergências?]
+[ fontes governo]
 
 CRITÉRIOS
 [O que realmente importa para a minha decisão?]
-- [critério 1]
-- [critério 2]
+- [jornada de 40horas semanais 1]
+- [1 hora de refecao 2]
 - [critério 3]
 
 COMPARAÇÃO
-[Como as alternativas se comportam nos critérios definidos?]
+[respeitar a nova escala 5 por 2]
 
 DECISÃO
-[O que eu, como responsável pela decisão, concluo?]
+[melhor escala posivel]
 ```
