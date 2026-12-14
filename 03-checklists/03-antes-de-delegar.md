@@ -1,12 +1,12 @@
 # Checklist: Antes de Delegar uma Tarefa
 
-- [ ] O objetivo está claro?
-- [ ] Dei contexto suficiente?
-- [ ] Defini quais recursos podem ser usados?
-- [ ] Deixei claros os limites?
-- [ ] Defini como será um bom resultado?
-- [ ] Sei quais ações precisam da minha aprovação?
-- [ ] Para uma tarefa maior, pedi o plano antes da execução?
-- [ ] Defini checkpoints para acompanhar o trabalho?
+- [x ] O objetivo está claro?
+- [ x] Dei contexto suficiente?
+- [x ] Defini quais recursos podem ser usados?
+- [x ] Deixei claros os limites?
+- [x ] Defini como será um bom resultado?
+- [ x] Sei quais ações precisam da minha aprovação?
+- [ x] Para uma tarefa maior, pedi o plano antes da execução?
+- [ x] Defini checkpoints para acompanhar o trabalho?
 
 **Autonomia não é ambiguidade.**
